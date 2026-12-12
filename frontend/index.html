@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SaveBite | Save Food, Share Happiness</title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">SaveBite<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#food">Available Food</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#" class="login-btn">Login</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="tagline">TOGETHER WE CAN MAKE A DIFFERENCE</span>
+
+            <h1>
+                Save Food,<br>
+                <span>Share Happiness.</span>
+            </h1>
+
+            <p>
+                Don't waste extra food. Share it with people who need it.
+                Join us in making our community better and reducing food wastage.
+            </p>
+
+            <a href="#food" class="main-btn">Explore Food →</a>
+        </div>
+
+        <div class="hero-image">
+            <div class="food-emoji">🥗</div>
+            <h3>Good Food, Good Life</h3>
+            <p>Every meal shared makes a difference.</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <span class="section-tag">ABOUT US</span>
+
+        <h2>What is SaveBite?</h2>
+
+        <p>
+            SaveBite is a food sharing platform that connects people
+            who have extra food with people who need it.
+            Our mission is to reduce food wastage and spread happiness
+            through food sharing.
+        </p>
+    </section>
+
+    <!-- Food Section -->
+    <section class="food-section" id="food">
+        <span class="section-tag">FIND FOOD NEAR YOU</span>
+
+<section id="add-food">
+    <h2>Donate Food</h2>
+    <p>Share your extra food with someone who needs it.</p>
+
+    <form id="foodForm">
+        <input type="text" id="foodName" placeholder="Food Name" required>
+
+        <textarea id="foodDescription" placeholder="Food Description" required></textarea>
+
+        <input type="text" id="foodQuantity" placeholder="Quantity (e.g. 5 plates)" required>
+
+        <input type="text" id="foodLocation" placeholder="Location" required>
+
+        <input type="date" id="foodExpiry" required>
+
+        <button type="submit">Donate Food</button>
+    </form>
+
+    <p id="foodMessage"></p>
+</section>
+
+        <h2>Available Food</h2>
+           <section id="my-requests">
+    <h2>My Food Requests</h2>
+<button type="button" onclick="loadMyRequests()">
+    View My Requests
+</button>
+    <div id="requestList">
+        <p>Your food requests will appear here.</p>
+    </div>
+</section>
+        <p>Discover food shared by generous donors.</p>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search food by name..."
+            >
+
+            <input
+                type="text"
+                id="locationInput"
+                placeholder="Enter location..."
+            >
+
+            <button type="button" id="searchBtn">Search</button>
+        </div>
+
+        <div id="foodList" class="food-list">
+            <p>Food listings will appear here.</p>
+        </div>
+    </section>
+
+<section id="register-section">
+    <h2>Create Your SaveBite Account</h2>
+
+    <form id="registerForm">
+        <input type="text" id="registerName"
+            placeholder="Full Name" required>
+
+        <input type="email" id="registerEmail"
+            placeholder="Email Address" required>
+
+        <input type="password" id="registerPassword"
+            placeholder="Password" required>
+
+        <input type="text" id="registerPhone"
+            placeholder="Phone Number" required>
+
+        <button type="submit">Register</button>
+    </form>
+
+    <p id="registerMessage"></p>
+</section>
+
+<section id="login-section">
+    <h2>Login to SaveBite</h2>
+
+    <form id="loginForm">
+        <input
+            type="email"
+            id="loginEmail"
+            placeholder="Enter your email"
+            required
+        >
+
+        <input
+            type="password"
+            id="loginPassword"
+            placeholder="Enter your password"
+            required
+        >
+
+        <button type="submit">Login</button>
+    </form>
+
+    <p id="loginMessage"></p>
+
+    <p>Don't have an account?
+        <a href="#register-section">Register here</a>
+    </p>
+</section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <h2>SaveBite.</h2>
+
+        <p>Save Food, Share Happiness.</p>
+
+        <p class="copyright">
+            © 2026 SaveBite. All rights reserved.
+        </p>
+    </footer>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>

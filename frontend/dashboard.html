@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaveBite - Donor Dashboard</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <header>
+        <h2>SaveBite Dashboard</h2>
+        <a href="./index.html">Back to Home</a>
+        <button id="logoutBtn">Logout</button>
+    </header>
+
+    <main>
+        <section id="dashboard">
+            <h1>Donor Dashboard</h1>
+            <p id="welcomeMessage"></p>
+            <p>Manage your donated food and food requests.</p>
+
+            <div class="dashboard-cards">
+                <div class="dashboard-cards">
+    <div class="food-card">
+        <h3>Total Donations</h3>
+        <h2 id="totalDonations">0</h2>
+    </div>
+
+    <div class="food-card">
+        <h3>Total Requests</h3>
+        <h2 id="totalRequests">0</h2>
+    </div>
+
+    <div class="food-card">
+        <h3>Approved Requests</h3>
+        <h2 id="approvedRequests">0</h2>
+    </div>
+</div>
+                <div class="food-card">
+                    <h3>My Donations</h3>
+                    <p>View your donated food items.</p>
+                    <button id="viewDonationsBtn">View Donations</button>
+                    <div id="donationList"></div>
+                    <h3>My Food Donation History</h3>
+                </div>
+
+                <div class="food-card">
+                    <h3>Food Requests</h3>
+                    <p>Manage requests received from users.</p>
+                    <button id="viewRequestsBtn">View Requests</button>
+                    <div id="requestList"></div>
+                    <div id="donationList"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+<script src="./dashboard.js"></script>
+</body>
+</html>
